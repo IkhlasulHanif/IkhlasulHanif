@@ -42,7 +42,6 @@ I work on **underspecification**. We tell a model "clean this up" or "handle it"
 - [**sci-rho**](https://github.com/IkhlasulHanif/sci-rho): code for *Sci-Rho*, a multilingual visually-grounded symbolic STEM benchmark (`arXiv:2606.08034`)
 - [**three-outliers-vault**](https://github.com/IkhlasulHanif/three-outliers-vault): data science competition portfolio (Gemastik, Satria Data, Intelligo, and more)
 - [**ifm-skills**](https://github.com/IkhlasulHanif/ifm-skills): agent skills for the IFM API (K2 Horizon, Jais)
-- [**ml-practice-competitions**](https://github.com/IkhlasulHanif/ml-practice-competitions): self-scored ML practice competitions (StarCraft II matchup classification and daily rainfall prediction)
 - [**QuranRepeater**](https://github.com/IkhlasulHanif/QuranRepeater): local Quran reader with recitation audio and verse repeat
 
 ---
